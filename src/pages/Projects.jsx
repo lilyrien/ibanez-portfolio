@@ -1,32 +1,50 @@
+
 const projects = [
   {
     title: 'BayanAlert',
-    description: 'A web-based community emergency reporting and response system.',
+    category: 'COMMUNITY SYSTEM',
+    initials: 'BA',
+    description:
+      'A web-based community emergency reporting and response system designed to help residents report incidents and improve communication with barangay officials.',
   },
   {
     title: 'Student Academic Progress System',
-    description: 'A web-based system for monitoring student academic performance and progress.',
+    category: 'ACADEMIC SYSTEM',
+    initials: 'SAP',
+    description:
+      'A web-based system designed to monitor student academic performance, track progress, and organize academic information.',
   },
   {
     title: 'Personal Portfolio',
-    description: 'My personal website showcasing my background, skills, and projects.',
+    category: 'WEB DEVELOPMENT',
+    initials: 'PI',
+    description:
+      'A personal portfolio website that presents my background, technical skills, projects, and journey as an Information Technology student.',
   },
 ]
 
 function Projects() {
   return (
-    <section className="page-section">
+    <section className="page-section projects-page">
       <div className="page-heading">
         <p className="eyebrow">MY WORK</p>
-        <h1>Projects</h1>
-        <p>These are simple project ideas and first drafts that I can improve over time.</p>
+        <h1>My Projects</h1>
+        <p>
+          Here are some of my projects and concepts that
+          showcase my interests and learning in Information Technology.
+        </p>
       </div>
 
       <div className="project-grid">
         {projects.map((project) => (
           <article className="project-card" key={project.title}>
-            <div className="project-image">Project image placeholder</div>
+            <div className="project-banner">
+              <span>{project.initials}</span>
+              <p>{project.category}</p>
+            </div>
+
             <div className="project-card-content">
+              <p className="project-category">{project.category}</p>
               <h2>{project.title}</h2>
               <p>{project.description}</p>
             </div>
